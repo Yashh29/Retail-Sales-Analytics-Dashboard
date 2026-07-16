@@ -1,0 +1,19 @@
+RETAIL SALES ANALYTICS
+
+Key Findings
+
+1. Technology generated the highest sales among all categories.
+2. Office Supplies generated strong profits despite lower sales than Technology.
+3. The West region contributed the highest sales and profits.
+4. The Consumer segment generated the highest revenue.
+5. Sales showed an overall increasing trend from 2014 to 2017.
+6. Canon imageCLASS 2200 Advanced Copier was the highest-selling product.
+7. Sean Miller generated the highest revenue among customers.
+
+Business Recommendations
+
+• Increase inventory for high-performing technology products.
+• Investigate the reasons behind lower-performing regions.
+• Improve Furniture profitability.
+• Launch targeted marketing campaigns for Home Office customers.
+• Focus on retaining high-value customers.
